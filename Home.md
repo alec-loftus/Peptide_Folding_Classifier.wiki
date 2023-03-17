@@ -15,11 +15,11 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi
 ---|---|---|---|---
 March 19th | * teehee | * teehee | * teehee | * teehee
----
+---|---|---|---|---
 March 26th |
----
+---|---|---|---|---
 April 2nd |
----
+---|---|---|---|---
 
 
 ## 
