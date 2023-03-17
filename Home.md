@@ -1,1 +1,3 @@
-Welcome to the Peptide_Folding_Classifier wiki!
+# Welcome to the Peptide_Folding_Classifier Design Document!
+
+## Overview:
