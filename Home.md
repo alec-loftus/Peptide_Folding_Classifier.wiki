@@ -13,7 +13,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 ## Milestones:
 
 Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi
----|---|---|---|---
+---|:---:|:---:|:---:|:---:
 March 19th |  HOW FAR CAN I GO AROUND TO EVERYTHING | HOW FAR CAN I GO AROUND TO EVERYTHING | HOW FAR CAN I GO AROUND TO EVERYTHING | HOW FAR CAN I GO AROUND TO EVERYTHING
 March 26th | * | * | * | * 
 April 2nd | * | * | * | *
