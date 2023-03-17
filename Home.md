@@ -12,14 +12,15 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 
 ## Milestones:
 
-Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi
----|:---:|:---:|:---:|:---:
-March 19th |  HOW FAR CAN I GO AROUND TO EVERYTHING | HOW FAR CAN I GO AROUND TO EVERYTHING | HOW FAR CAN I GO AROUND TO EVERYTHING | HOW FAR CAN I GO AROUND TO EVERYTHING
-March 26th | * | * | * | * 
-April 2nd | * | * | * | *
-April 9th | * | * | * | *
-April 16th | * | * | * | *
-April 23rd | * | * | * | *
-April 30th | * | * | * | *
+Week | Notably Weekly Events | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi
+--- | --- |:---:|:---:|:---:|:---:
+Week 1<br>3/13-3/17 | | * | * | * | *
+Week 2<br>3/20-3/24 | Initial Presentation | * | * | * | * 
+Week 3<br>3/27-3/31 | 5-min Presentation | * | * | * | *
+Week 4<br>4/3-4/7 | | * | * | * | *
+Week 5<br>4/10-4/14 | | * | * | * | *
+Week 6<br>4/17-4/21 | | * | * | * | *
+Week 7<br>4/24-4/28 | | * | * | * | *
+Week 8<br>5/1-5/5 | | * | * | * | *
 
 ## 
