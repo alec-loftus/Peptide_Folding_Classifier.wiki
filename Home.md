@@ -13,7 +13,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 ## Milestones:
 
 Week | Notably Weekly Events | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi
---- |:---:|:---:|:---:|:---:|:---:
+:---:|:---:|:---:|:---:|:---:|:---:
 Week 1<br>3/13-3/17 | | * | * | * | *
 Week 2<br>3/20-3/24 | Initial Presentation | * | * | * | * 
 Week 3<br>3/27-3/31 | 5-min Presentation | * | * | * | *
