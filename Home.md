@@ -1,4 +1,3 @@
-# Welcome to the Peptide_Folding_Classifier 
-# Design Document!
+# Welcome to the Peptide_Folding_Classifier\nDesign Document!
 
 ## Overview:
