@@ -1,6 +1,6 @@
 # Welcome to our Design Document!
 
-This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Rohan Sethi as a part of COMP383/483 coursework at Loyola University Chicago's Bioinformatics program.
+This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Rohan Sethi as a part of Dr. Wheeler's COMP383/483 class.
 
 ## Overview:
 
@@ -14,7 +14,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 
 Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi
 ---|---|---|---|---
-March 19th | This is a test \n another test | * teehee | * teehee | * teehee
+March 19th | This is a test <br> another test | TEST TEST TEST TEST TEST TEST HOW FAR CAN I GO AROUND TO EVERYTHING | * teehee | * teehee
 March 26th | * | * | * | * 
 April 2nd | * | * | * | *
 
