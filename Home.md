@@ -12,7 +12,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 
 ## Milestones:
 
-Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines at End of Week
+Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | End of Week Deadlines
 :---:|:---|:---|:---|:---|:---
 <sub>Week 1<br>3/13-3/17 | <sub>Weekly Milestones table/slides<br>Make Design Document | <sub>Implementation Plan slides<br>Assist with Proposed Solution | <sub>Introduction Slides<br>Prepare questions for PKH | <sub>Implementation Plan slides<br>Assist with Goals & Non-Goals | --
 <sub>Week 2<br>3/20-3/24 | * | * | * | * | <sub>Initial Presentation
