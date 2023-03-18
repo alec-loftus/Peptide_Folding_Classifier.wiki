@@ -17,10 +17,10 @@ Week | Notably Weekly Events | Alec Loftus | Mohammed Alsawi | Erin Maley | Roha
 Week 1<br>3/13-3/17 | | * | * | * | *
 Week 2<br>3/20-3/24 | Initial Presentation | * | * | * | * 
 Week 3<br>3/27-3/31 | 5-min Presentation | * | * | * | *
-Week 4<br>4/3-4/7 | | * | * | * | *
-Week 5<br>4/10-4/14 | | * | * | * | *
-Week 6<br>4/17-4/21 | | * | * | * | *
-Week 7<br>4/24-4/28 | | * | * | * | *
-Week 8<br>5/1-5/5 | | * | * | * | *
+Week 4<br>4/3-4/7 | EASTER BREAK | * | * | * | *
+Week 5<br>4/10-4/14 | 5-min Presentation | * | * | * | *
+Week 6<br>4/17-4/21 | Cross-team hacking | * | * | * | *
+Week 7<br>4/24-4/28 | Final Presentation | * | * | * | *
+Week 8<br>5/1-5/5 | Final App Note<br>Final Project Code turned in | * | * | * | *
 
 ## 
