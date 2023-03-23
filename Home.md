@@ -16,10 +16,10 @@ Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines/Even
 :---:|:---|:---|:---|:---|:---
 <sub>Week 1<br>3/13-3/17 | -- | -- | -- | -- | -- 
 <sub>Week 2<br>3/20-3/24 | <sub>Weekly Milestones table/slides<br>Make Design Document | <sub>Implementation Plan slides<br>Assist with Proposed Solution | <sub>Introduction Slides<br>Prepare questions for PKH | <sub>Implementation Plan slides<br>Assist with Goals & Non-Goals | <sub>Meeting w/ PKH Tuesday?<br>Initial Presentation
-<sub>Week 3<br>3/27-3/31 | * | * | * | * | <sub>5-min Presentation
+<sub>Week 3<br>3/27-3/31 | * | * | * | * | <sub>5-min Presentation<br>Repo Check #1
 <sub>Week 4<br>4/3-4/7 | * | * | * | * | <sub>EASTER BREAK
-<sub>Week 5<br>4/10-4/14 | * | * | * | * | <sub>5-min Presentation
-<sub>Week 6<br>4/17-4/21 | * | * | * | * | <sub>Cross-team hacking
+<sub>Week 5<br>4/10-4/14 | * | * | * | * | <sub>5-min Presentation<br>Repo Check #2
+<sub>Week 6<br>4/17-4/21 | * | * | * | * | <sub>Cross-team hacking<br>Repo Check #3
 <sub>Week 7<br>4/24-4/28 | * | * | * | * | <sub>Final Presentation
 <sub>Week 8<br>5/1-5/5 | * | * | * | * | <sub>Final App Note<br>Final Project Code turned in
 
