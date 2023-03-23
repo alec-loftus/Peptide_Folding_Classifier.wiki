@@ -8,7 +8,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 
 
 ## Goals and Non-Goals:
-<ul><li>Primary goals:<ul><li>Create scripts for training and testing a couple of ML models on synthesized protein datasets<li>Have documented accuracy reports for various models<li>Consider other relevant information that may be nice to have in test data (more of a scientific question/goal than programming)<br>
+<ul><li>Primary goals:<ul><li>Create scripts for training and testing a couple of ML models on synthesized protein datasets<li>Have documented accuracy reports for various models<li>Consider other relevant information that may be nice to have in test data (more of a scientific question/goal than programming)</ul>
 
 <ul><li>Nongoals:<li>Deep learning models testing the datasets (would be nice to include for comparison but not essential for success)
 ## Proposed Solution:
