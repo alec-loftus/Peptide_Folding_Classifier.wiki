@@ -14,7 +14,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 
 Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines/Events
 :---:|:---|:---|:---|:---|:---
-<sub>Week 1<br>3/13-3/17 | -- | -- | -- | -- | -- 
+<sub>Week 1<br>3/13-3/17 | Read literature | Begin slide work | Prepare questions for PKH | Read through code files | <sub>First group meeting!
 <sub>Week 2<br>3/20-3/24 | <sub>Weekly Milestones table/slides<br>Make Design Document | <sub>Implementation Plan slides<br>Assist with Proposed Solution | <sub>Introduction Slides<br>Prepare questions for PKH | <sub>Implementation Plan slides<br>Assist with Goals & Non-Goals | <sub>Meeting w/ PKH Tuesday?<br>Initial Presentation
 <sub>Week 3<br>3/27-3/31 | * | * | * | * | <sub>5-min Presentation<br>Repo Check #1
 <sub>Week 4<br>4/3-4/7 | * | * | * | * | <sub>EASTER BREAK
