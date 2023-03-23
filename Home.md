@@ -19,9 +19,9 @@ Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines/Even
 :---:|:---|:---|:---|:---|:---
 <sub>Week 1<br>3/13-3/17 | Read literature | Begin slide work | Prepare questions for PKH | Read through code files | <sub>First group meeting!
 <sub>Week 2<br>3/20-3/24 | <sub>Weekly Milestones table/slides<br>Make Design Document | <sub>Implementation Plan slides<br>Assist with Proposed Solution | <sub>Introduction Slides<br>Prepare questions for PKH | <sub>Implementation Plan slides<br>Assist with Goals & Non-Goals | <sub>Meeting w/ PKH Tuesday?<br>Initial Presentation
-<sub>Week 3<br>3/27-3/31 | <sub>Keep Wiki/Milestones updated<br>Work on script to initiate model |  | Comment through .jpynb code | <sub>Research/determine ML models to use | <sub>5-min Presentation<br>Repo Check #1
-<sub>Week 4<br>4/3-4/7 | * | * | * | Work on code to train model | <sub>EASTER BREAK
-<sub>Week 5<br>4/10-4/14 | * | * | * | * | <sub>5-min Presentation<br>Repo Check #2
+<sub>Week 3<br>3/27-3/31 | <sub>Keep Wiki/Milestones updated<br>Work on script to initiate model<br>Make sure everything's pushed by EOD Friday for Repo check | Work on script to assess accuracy | Comment through .jpynb code<br>Prepare presentation<br>Work on script to train model | <sub>Work on script to train model | <sub>5-min Presentation<br>Repo Check #1
+<sub>Week 4<br>4/3-4/7 | Test Mohammed's accuracy code | Test Rohan's training code | Test Alec's initializing code | Continue work on training code<br> Update README to include information on the ML models used | <sub>EASTER BREAK
+<sub>Week 5<br>4/10-4/14 | Prepare presentation<br> | Check all code thus far has been commented and pushed | Update wiki/weekly milestones | Train using deep learning models | <sub>5-min Presentation<br>Repo Check #2
 <sub>Week 6<br>4/17-4/21 | * | * | * | * | <sub>Cross-team hacking<br>Repo Check #3
 <sub>Week 7<br>4/24-4/28 | * | * | * | * | <sub>Final Presentation
 <sub>Week 8<br>5/1-5/5 | * | * | * | * | <sub>Final App Note<br>Final Project Code turned in
