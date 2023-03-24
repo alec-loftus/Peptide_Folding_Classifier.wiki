@@ -18,7 +18,8 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 <ul>
   <li>Non-Goals:</li>
     <ul>
-      <li>Deep learning models testing the datasets (would be nice to include for comparison but not essential for success)</li>
+      <li>Deep learning models testing the datasets (would be nice to include for comparison but not essential for success)
+    </ul>
 </ul>
 
 ## Proposed Solution:
