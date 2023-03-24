@@ -38,7 +38,7 @@ Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines/Even
 <sub>Week 4<br>4/3-4/7 | <sub>Test Mohammed's accuracy code | <sub>Test Rohan's training code | <sub>Test Alec's initializing code | <sub>Continue work on training code<br> Update README to include information on the ML models used | <sub>EASTER BREAK
 <sub>Week 5<br>4/10-4/14 | Prepare presentation<br> | <sub>Check all code thus far has been commented and pushed | <sub>Update wiki/weekly milestones | <sub>Train using deep learning models | <sub>5-min Presentation<br>Repo Check #2
 <sub>Week 6<br>4/17-4/21 | <sub>Update README and comment code | <sub>Test all code for training | <sub>Continue work on deep learning models code<br>Begin work on Final Presentation | <sub>Comment code<br>Check in with PKH | <sub>Cross-team hacking<br>Repo Check #3
-<sub>Week 7<br>4/24-4/28 | <sub>Test code<br>Work on Presentation | <sub>Work on Final Presentation | <sub>Check all code<br>Overview presentation work | <sub>Work on Final Presentation | <sub>Final Presentation
-<sub>Week 8<br>5/1-5/5 | <sub>Ensure all pulls go through<br>Update the Wiki final time<br>Check Erin's deep learning code final time  | <sub>Work on App Note<br>Update README | <sub>Work on App Note | <sub>Make sure all code has been commented | <sub>Final App Note<br>Final Project Code turned in
+<sub>Week 7<br>4/24-4/28 | <sub>Test Erin's deep learning code final time <br>Work on Presentation | <sub>Work on Final Presentation | <sub>Check all code<br>Overview presentation work | <sub>Work on Final Presentation | <sub>Final Presentation
+<sub>Week 8<br>5/1-5/5 | <sub>Ensure all pulls go through<br>Update the Wiki final time<br> | <sub>Work on App Note<br>Update README | <sub>Work on App Note | <sub>Make sure all code has been commented | <sub>Final App Note<br>Final Project Code turned in
 
 ## 
