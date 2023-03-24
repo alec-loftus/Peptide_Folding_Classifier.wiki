@@ -15,6 +15,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
       <li>Have documented accuracy reports for various models</li>
       <li>Consider other relevant information that may be nice to have in test data (more of a scientific question/goal than programming)
     </ul>
+</ul>
 <ul>
   <li>Non-Goals:</li>
     <ul>
