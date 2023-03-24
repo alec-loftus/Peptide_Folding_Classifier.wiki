@@ -20,7 +20,7 @@ We know the shapes of proteins are vital to enabling their function. We also kno
 <ul>
   <li>Non-Goals:</li>
     <ul>
-      <li>Deep learning models testing the datasets (would be nice to include for comparison but not essential for success)<li>
+      <li>Deep learning models testing the datasets (would be nice to include for comparison but not essential for success)
       <li>We will not be determining more specific information about the protein folding other than whether it is 'folded' according to the set threshold (i.e. we won't label degree or category of folding) and the ML model's accuracy with that binary.
     </ul>
 </ul>
