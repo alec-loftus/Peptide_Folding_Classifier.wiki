@@ -29,7 +29,7 @@ This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Roha
 
 Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines/Events
 :---:|:---|:---|:---|:---|:---
-<sub>Week 1<br>3/13-3/17 | Read literature | Begin slide work | Prepare questions for PKH | Read through code files | <sub>First group meeting!
+<sub>Week 1<br>3/13-3/17 | <sub>Read literature<br>Work on Design Doc | <sub>Begin slide work | <sub>Prepare questions for PKH | <sub>Read through code files | <sub>First group meeting!
 <sub>Week 2<br>3/20-3/24 | <sub>Weekly Milestones table/slides<br>Make Design Document | <sub>Implementation Plan slides<br>Assist with Proposed Solution | <sub>Introduction Slides<br>Prepare questions for PKH | <sub>Implementation Plan slides<br>Assist with Goals & Non-Goals | <sub>Meeting w/ PKH Tuesday?<br>Initial Presentation
 <sub>Week 3<br>3/27-3/31 | <sub>Keep Wiki/Milestones updated<br>Work on script to initiate model<br>Make sure everything's pushed by EOD Friday for Repo check | Work on script to assess accuracy | Comment through .jpynb code<br>Prepare presentation<br>Work on script to train model | <sub>Work on script to train model | <sub>5-min Presentation<br>Repo Check #1
 <sub>Week 4<br>4/3-4/7 | Test Mohammed's accuracy code | Test Rohan's training code | Test Alec's initializing code | Continue work on training code<br> Update README to include information on the ML models used | <sub>EASTER BREAK
