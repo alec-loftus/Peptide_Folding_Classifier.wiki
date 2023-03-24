@@ -26,7 +26,11 @@ We know the shapes of proteins are vital to enabling their function. We also kno
 </ul>
 
 ## Proposed Solution:
-The structure of this project is less developing a full pipeline to run a number of scripts/tools and produce usable data. Instead, this project serves as a means of testing machine learning models and gauging their aptitude for predicting protein folding propensity in different pHs. Data will be initialized and prepared for each model as needed and as specified for testing. Subsets of data will be created for training that will be different and/or subset from the data that we use to test each model. Scikit-learn will be the primary ML tool used to run the data as well as to assess accuracy of prediction. 
+The structure of this project is less developing a full pipeline to run a number of scripts/tools and produce usable data. Instead, this project serves as a means of testing machine learning models and gauging their aptitude for predicting protein folding propensity in different pHs. Data will be initialized and prepared for each model as needed and as specified for testing. Subsets of data will be created for training that will be different and/or subset from the data that we use to test each model.
+
+Scikit-learn will be the primary ML tool used to run the data as well as to assess accuracy of prediction. F1 scores will be generated from the precision assessing functions of the tool. Repetition of testing models with various parts of the data will help to understand the weight of each feature in predicting protein folding. Keeping a record of all of the predictions made by each tool and their F1 scores with each subset of data with any feature alterations will allow results to be verifiable and to help determine which tool(s) work the best at predicting protein folding under the circumstances outlined for us by the lab providing the project.
+
+
 
 ## Milestones:
 
@@ -40,5 +44,3 @@ Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines/Even
 <sub>Week 6<br>4/17-4/21 | <sub>Update README and comment code<br>Pulls for Repo Check #3 | <sub>Test all code for training | <sub>Continue work on deep learning models code<br>Begin work on Final Presentation | <sub>Comment code<br>Check in with PKH | <sub>Cross-team hacking<br>Repo Check #3
 <sub>Week 7<br>4/24-4/28 | <sub>Test Erin's deep learning code final time <br>Work on Presentation | <sub>Work on Final Presentation | <sub>Check all code<br>Overview presentation work | <sub>Work on Final Presentation | <sub>Final Presentation
 <sub>Week 8<br>5/1-5/5 | <sub>Ensure all pulls go through<br>Update the Wiki final time<br> | <sub>Work on App Note<br>Update README | <sub>Work on App Note | <sub>Make sure all code has been commented | <sub>Final App Note<br>Final Project Code turned in
-
-## 
