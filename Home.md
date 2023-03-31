@@ -2,17 +2,17 @@
 
 This project was completed by Alec Loftus, Mohammed Alsawi, Erin Maley, and Rohan Sethi in Dr. Wheeler's COMP383/483 class. The project was provided by Dr. Peter Kekenes-Huskey for his lab work at the Stritch School of Medicine.
 
-## Overview:
+## Overview
 We know the shapes of proteins are vital to enabling their function. We also know that the pH environment around the protein also plays an impact in its ability to fold- the polarities of each amino acid in the protein contribute to folding and are impacted by the pH. With all this, some 30% of proteins that are coded for never fold at all. The ability and willingness to fold by nature and in different pHs can generally be predicted by sequence alone, which is what this project seeks to do.
 
 Datasets have been provided of proteins and their folding propensities at pH 3.0 and pH 7.0 by Dr. Peter Kekenes-Huskey and his lab. By generating training and testing datasets from these for machine learning models, we will be able to evaluate each model's ability to accurately predict whether or not a protein will fold, given we know that at pH 3.0 the proteins should fold and at pH 7.0 they should be unfolded. 
 
 To start, all features will be included in the testing. After F1 scores have been collected, modifications may be made to the datasets to test prediction accuracy with more and/or less features, depending upon when we or what Dr. Kekenes-Huskey think could be important to aid in machine learning. By the end, we will have a greater understanding of what features provide the most reliable information for the most accurate model of protein folding prediction. 
 
-## Context:
+## Context
 While protein folding can be predicted by sequence, knowing the tool(s) that do it best given certain relevant features is a step in the process that cannot always be applied universally. Taking the datasets provided by Dr. Kekenes-Huskey and evaluating protein folding prediction skill of various models is the first step in addressing the problem of fully predicting conformations of folded proteins. Accurately predicting folding means an at least decently accurate assessment of the degrees of rotation of the protein when it is able to fold, which means that understanding full conformation from sequence alone could be more possible than it already is.
 
-## Goals and Non-Goals:
+## Goals and Non-Goals
 <ul>
   <li>Primary Goals:</li>
     <ul>
@@ -29,14 +29,14 @@ While protein folding can be predicted by sequence, knowing the tool(s) that do 
     </ul>
 </ul>
 
-## Proposed Solution:
+## Proposed Solution
 The structure of this project is less developing a full pipeline to run a number of scripts/tools and produce usable data. Instead, this project serves as a means of testing machine learning models and gauging their aptitude for predicting protein folding propensity in different pHs. Data will be initialized and prepared for each model as needed and as specified for testing. Subsets of data will be created for training that will be different and/or subset from the data that we use to test each model.
 
 Scikit-learn will be the primary ML tool used to run the data as well as to assess accuracy of prediction. F1 scores will be generated from the precision assessing functions of the tool. Repetition of testing models with various parts of the data will help to understand the weight of each feature in predicting protein folding. Keeping a record of all of the predictions made by each tool and their F1 scores with each subset of data with any feature alterations will allow results to be verifiable and to help determine which tool(s) work the best at predicting protein folding under the circumstances outlined for us by the lab providing the project.
 
 
 
-## Milestones:
+## Milestones
 
 Week | Alec Loftus | Mohammed Alsawi | Erin Maley | Rohan Sethi | Deadlines/Events
 :---:|:---|:---|:---|:---|:---
